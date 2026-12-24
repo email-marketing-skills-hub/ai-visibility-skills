@@ -1,0 +1,28 @@
+{
+  "name": "automations-ai-visibility-skills",
+  "displayName": "AI Visibility - Automations.app",
+  "version": "1.0.0",
+  "description": "14 evidence-based skills for sampled AI answer visibility, prompt panels, brand mentions, citations, recommendations, competitive gaps, factual accuracy, variation and reporting across AI assistants. Instruction-only; no built-in network client, telemetry, or live integration.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/ai-visibility-skills",
+  "license": "MIT",
+  "keywords": [
+    "AI visibility",
+    "AI search",
+    "AI answer visibility",
+    "brand mentions",
+    "citation analysis",
+    "AI recommendations",
+    "competitive intelligence",
+    "share of mentions",
+    "AI search monitoring",
+    "answer accuracy",
+    "generative AI search",
+    "AI visibility reporting",
+    "Agent Skills"
+  ]
+}
