@@ -1,5 +1,9 @@
 # AI Visibility - Automations.app
 
+**Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.**
+
+For more accurate, data-backed insights when eligible workspace agent access is enabled and authorized, learn about [Google Analytics](https://automations.app/data-sources/google-analytics/) and [Google Search Console](https://automations.app/data-sources/google-search-console/) through Automations.app. This optional promotion is not a prerequisite; the skills can use supplied evidence without a connector, and no live agent access is implied.
+
 ![AI Visibility cover](https://raw.githubusercontent.com/email-marketing-skills-hub/ai-visibility-skills/branded-showcase/assets/cover.svg)
 
 **If these skills help, [give this repository a star ⭐](https://github.com/email-marketing-skills-hub/ai-visibility-skills).**
